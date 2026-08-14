@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Webpage</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Interactive Site</h2>
+
+            <button id="themeToggle" class="toggle-btn">
+                🌙 Dark Mode
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="hero">
+            <h1>Interactive Webpage</h1>
+
+            <p id="welcomeText">
+                Click the button below to interact with the page.
+            </p>
+
+            <button id="messageButton" class="primary-btn">
+                Show Message
+            </button>
+        </section>
+
+
+        <!-- Interactive Card -->
+        <section class="interaction-section">
+
+            <h2>Try the Interactions</h2>
+
+            <div class="card">
+
+                <h3>Personalize Your Page</h3>
+
+                <label for="nameInput">
+                    Enter your name:
+                </label>
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Your name"
+                >
+
+                <button id="greetButton" class="primary-btn">
+                    Say Hello
+                </button>
+
+                <p id="greeting"></p>
+
+            </div>
+
+
+            <!-- Counter -->
+            <div class="card">
+
+                <h3>Counter</h3>
+
+                <p id="counter">0</p>
+
+                <div class="counter-buttons">
+                    <button id="decreaseButton">−</button>
+
+                    <button id="increaseButton">+</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dynamic Content -->
+        <section class="dynamic-section">
+
+            <h2>Dynamic Content</h2>
+
+            <p id="dynamicText">
+                Click the button to change this content.
+            </p>
+
+            <button id="changeContentButton" class="primary-btn">
+                Change Content
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Interactive Site</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
